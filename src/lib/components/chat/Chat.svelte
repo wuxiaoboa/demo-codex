@@ -3276,6 +3276,7 @@
 										{continueResponse}
 										{regenerateResponse}
 										{mergeResponses}
+										{stopResponse}
 										{chatActionHandler}
 										{addMessages}
 										topPadding={true}
